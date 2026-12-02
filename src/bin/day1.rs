@@ -33,13 +33,21 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         .sorted_by(|a, b| Ord::cmp(&a.1, &b.1).reverse())
         .collect();
 
-    let result = sorted
+    let result_pt1 = sorted
         .iter()
         .take(3)
         .map(|item| i32::from(*item.0))
         .product::<i32>();
 
-    println!("{:?}", result);
+    println!("pt1: {:?}", result_pt1);
+
+    let result_pt2 = sorted
+        .iter()
+        .rev()
+        .take(3)
+        .map(|item| i32::from(*item.0))
+        .product::<i32>();
+    println!("pt2: {:?}", result_pt2);
 
     Ok(())
 }
