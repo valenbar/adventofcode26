@@ -6,7 +6,7 @@ use adventofcode26::get_day_input;
 fn main() -> Result<(), Box<dyn std::error::Error>> {
     let day = get_day_input(1)?;
 
-    let input = day.input;
+    let input = day.real;
 
     let input_list = input
         .lines()

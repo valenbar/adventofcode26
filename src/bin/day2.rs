@@ -41,7 +41,7 @@ fn compute_distance(input: &str) -> i32 {
 fn main() -> Result<(), Box<dyn std::error::Error>> {
     let day = get_day_input(2)?;
     let input: String = day
-        .input
+        .real
         .chars()
         .filter(|&c| c != '\n' && c != '\r')
         .collect();
